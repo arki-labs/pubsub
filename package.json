@@ -1,6 +1,6 @@
 {
   "name": "@arki/pubsub",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Publish and subscribe with one contract and a dedicated integration per backend: memory, Postgres LISTEN/NOTIFY, SQLite (a polled table) and Redis.",
   "license": "MIT",
   "repository": {
@@ -61,6 +61,7 @@
     "src/**",
     "!src/**/*.test.*",
     "!src/**/*.spec.*",
+    "!src/**/*.test-d.ts",
     "!src/**/__tests__/**",
     "docs/**",
     "llms.txt",
@@ -75,7 +76,7 @@
     "zod": "4.6.5"
   },
   "peerDependencies": {
-    "@arki/db": "^0.6.0",
+    "@arki/db": "^0.7.0",
     "drizzle-orm": "^1.0.0-rc.4",
     "ioredis": "^5.11.1",
     "vitest": "^5.0.3"
